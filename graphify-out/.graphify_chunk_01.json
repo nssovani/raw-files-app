@@ -1,0 +1,685 @@
+{
+  "nodes": [
+    {
+      "id": "readme_rawfilesapp",
+      "label": "RawFilesApp",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "line 1",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_minio",
+      "label": "MinIO (local S3-compatible object storage)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "line 7",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_postgresql",
+      "label": "PostgreSQL (image catalog metadata store)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "line 7",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_terraform",
+      "label": "Terraform (infrastructure as code)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "line 5",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_aws_s3",
+      "label": "AWS S3 (cloud object storage for RAW and processed assets)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "line 5",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_iam",
+      "label": "AWS IAM Role/Policy (presigned URL access identity)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "line 18",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_raw_bucket",
+      "label": "RAW bucket (S3/MinIO bucket for unprocessed RAW image assets)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "line 34",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_processed_bucket",
+      "label": "Processed bucket (S3/MinIO bucket for processed image assets)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "line 35",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_presigned_url_flow",
+      "label": "Presigned URL flow (upload/download via pre-authorized URLs)",
+      "file_type": "rationale",
+      "source_file": "README.md",
+      "source_location": "line 51-52",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_backend_api",
+      "label": "Backend API service (presigned URLs + metadata + RAW/XMP linkage)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "line 56",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_react_frontend",
+      "label": "React frontend web app",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "line 7",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_react_native_mobile",
+      "label": "React Native mobile app (iOS/iPadOS/macOS/Android)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "line 8",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_create_buckets_sh",
+      "label": "local/minio/init/create-buckets.sh (MinIO bucket bootstrap script)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "line 22",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_photo_storage_module",
+      "label": "infra/terraform/modules/photo_storage (S3 storage primitives module)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "line 18",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_app_uploader_identity_module",
+      "label": "infra/terraform/modules/app_uploader_identity (IAM role/policy module)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "line 19",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_dev_env",
+      "label": "infra/terraform/environments/dev (composable AWS dev environment)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "line 20",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_bucket_separation_rationale",
+      "label": "Separate RAW vs processed buckets for independent lifecycle management",
+      "file_type": "rationale",
+      "source_file": "README.md",
+      "source_location": "line 50",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_minio_s3_mirror_rationale",
+      "label": "MinIO mirrors S3 semantics locally for pre-cloud development/testing",
+      "file_type": "rationale",
+      "source_file": "README.md",
+      "source_location": "line 52",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "dockercompose_postgres_service",
+      "label": "postgres service (Docker container: postgres:16-alpine)",
+      "file_type": "code",
+      "source_file": "docker-compose.yml",
+      "source_location": "line 2",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "dockercompose_minio_service",
+      "label": "minio service (Docker container: minio/minio:latest)",
+      "file_type": "code",
+      "source_file": "docker-compose.yml",
+      "source_location": "line 20",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "dockercompose_minio_init_service",
+      "label": "minio-init service (Docker container: minio/mc:latest, bucket bootstrap)",
+      "file_type": "code",
+      "source_file": "docker-compose.yml",
+      "source_location": "line 34",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "dockercompose_postgres_volume",
+      "label": "postgres-data Docker volume",
+      "file_type": "code",
+      "source_file": "docker-compose.yml",
+      "source_location": "line 51",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "dockercompose_minio_volume",
+      "label": "minio-data Docker volume",
+      "file_type": "code",
+      "source_file": "docker-compose.yml",
+      "source_location": "line 52",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "dockercompose_dockercompose",
+      "label": "docker-compose.yml (local MinIO + PostgreSQL runtime stack)",
+      "file_type": "code",
+      "source_file": "docker-compose.yml",
+      "source_location": "line 1",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "readme_rawfilesapp",
+      "target": "readme_minio",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 7",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_rawfilesapp",
+      "target": "readme_postgresql",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 7",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_rawfilesapp",
+      "target": "readme_terraform",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 5",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_rawfilesapp",
+      "target": "readme_aws_s3",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 5",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_rawfilesapp",
+      "target": "readme_react_frontend",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 7",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_rawfilesapp",
+      "target": "readme_react_native_mobile",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 8",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_rawfilesapp",
+      "target": "readme_backend_api",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 56",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_terraform",
+      "target": "readme_photo_storage_module",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 18",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_terraform",
+      "target": "readme_app_uploader_identity_module",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 19",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_terraform",
+      "target": "readme_dev_env",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 20",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_photo_storage_module",
+      "target": "readme_aws_s3",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 11-13",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_photo_storage_module",
+      "target": "readme_raw_bucket",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 12",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_photo_storage_module",
+      "target": "readme_processed_bucket",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 12",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_app_uploader_identity_module",
+      "target": "readme_iam",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 14-15",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_iam",
+      "target": "readme_presigned_url_flow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 14-15",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_backend_api",
+      "target": "readme_presigned_url_flow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 57",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_backend_api",
+      "target": "readme_postgresql",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 58",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_rawfilesapp",
+      "target": "dockercompose_dockercompose",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 23",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_rawfilesapp",
+      "target": "readme_create_buckets_sh",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 22",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_bucket_separation_rationale",
+      "target": "readme_raw_bucket",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 50",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_bucket_separation_rationale",
+      "target": "readme_processed_bucket",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 50",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_minio_s3_mirror_rationale",
+      "target": "readme_minio",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 52",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_minio_s3_mirror_rationale",
+      "target": "readme_aws_s3",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 52",
+      "weight": 1.0
+    },
+    {
+      "source": "dockercompose_dockercompose",
+      "target": "dockercompose_postgres_service",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docker-compose.yml",
+      "source_location": "line 2",
+      "weight": 1.0
+    },
+    {
+      "source": "dockercompose_dockercompose",
+      "target": "dockercompose_minio_service",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docker-compose.yml",
+      "source_location": "line 20",
+      "weight": 1.0
+    },
+    {
+      "source": "dockercompose_dockercompose",
+      "target": "dockercompose_minio_init_service",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docker-compose.yml",
+      "source_location": "line 34",
+      "weight": 1.0
+    },
+    {
+      "source": "dockercompose_minio_init_service",
+      "target": "dockercompose_minio_service",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docker-compose.yml",
+      "source_location": "line 37-38",
+      "weight": 1.0
+    },
+    {
+      "source": "dockercompose_minio_init_service",
+      "target": "readme_create_buckets_sh",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docker-compose.yml",
+      "source_location": "line 40",
+      "weight": 1.0
+    },
+    {
+      "source": "dockercompose_minio_init_service",
+      "target": "readme_raw_bucket",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docker-compose.yml",
+      "source_location": "line 45",
+      "weight": 1.0
+    },
+    {
+      "source": "dockercompose_minio_init_service",
+      "target": "readme_processed_bucket",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docker-compose.yml",
+      "source_location": "line 46",
+      "weight": 1.0
+    },
+    {
+      "source": "dockercompose_postgres_service",
+      "target": "dockercompose_postgres_volume",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docker-compose.yml",
+      "source_location": "line 13",
+      "weight": 1.0
+    },
+    {
+      "source": "dockercompose_minio_service",
+      "target": "dockercompose_minio_volume",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docker-compose.yml",
+      "source_location": "line 32",
+      "weight": 1.0
+    },
+    {
+      "source": "dockercompose_postgres_service",
+      "target": "readme_postgresql",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "docker-compose.yml",
+      "source_location": "line 2",
+      "weight": 1.0
+    },
+    {
+      "source": "dockercompose_minio_service",
+      "target": "readme_minio",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "docker-compose.yml",
+      "source_location": "line 20",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_minio",
+      "target": "readme_aws_s3",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "README.md",
+      "source_location": "line 52",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_raw_bucket",
+      "target": "readme_processed_bucket",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "README.md",
+      "source_location": "line 34-35",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_react_frontend",
+      "target": "readme_react_native_mobile",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "README.md",
+      "source_location": "line 7-8",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "local_dev_stack",
+      "label": "Local Development Stack (Docker + MinIO + PostgreSQL)",
+      "nodes": [
+        "dockercompose_dockercompose",
+        "dockercompose_minio_service",
+        "dockercompose_postgres_service",
+        "dockercompose_minio_init_service"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docker-compose.yml"
+    },
+    {
+      "id": "storage_separation_pattern",
+      "label": "Dual-bucket storage separation for RAW and processed assets",
+      "nodes": [
+        "readme_raw_bucket",
+        "readme_processed_bucket",
+        "readme_bucket_separation_rationale"
+      ],
+      "relation": "implement",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    },
+    {
+      "id": "presigned_url_infrastructure",
+      "label": "Presigned URL infrastructure (IAM + S3/MinIO + Backend API)",
+      "nodes": [
+        "readme_iam",
+        "readme_presigned_url_flow",
+        "readme_backend_api",
+        "readme_aws_s3"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

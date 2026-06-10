@@ -1,0 +1,26 @@
+project_name = "rawfilesapp"
+environment  = "dev"
+aws_region   = "us-east-1"
+
+force_destroy = false
+
+assume_role_service = "ecs-tasks.amazonaws.com"
+
+cors_allowed_origins = [
+  "http://localhost:3000",
+  "http://localhost:5173",
+  "http://localhost:19006"
+]
+
+raw_transition_days            = 30
+raw_transition_storage_class   = "STANDARD_IA"
+raw_expiration_days            = 0
+processed_transition_days      = 30
+processed_transition_storage_class = "STANDARD_IA"
+processed_expiration_days      = 0
+
+tags = {
+  managed_by = "terraform"
+  app        = "rawfiles"
+  owner      = "wildlife-photo-team"
+}
